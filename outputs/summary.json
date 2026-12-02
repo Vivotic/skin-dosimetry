@@ -1,0 +1,232 @@
+{
+  "winner": "SVR (RBF)",
+  "winner_features": [
+    "ID_IG",
+    "I2D_IG",
+    "La_nm",
+    "Inv_La_nm",
+    "N_D"
+  ],
+  "winner_metrics": {
+    "Model": "SVR (RBF)",
+    "RMSE_Gy": 2.258955325901916,
+    "MAE_Gy": 1.7399522994101004,
+    "R2": 0.484036484891746,
+    "LOO_RMSE_Gy": 2.221427080727501,
+    "LOO_MAE_Gy": 1.7233057096614406,
+    "LOO_R2": 0.5010375859464604,
+    "CI_RMSE_Low": 1.7621419139928225,
+    "CI_RMSE_High": 2.747434894044631,
+    "CI_MAE_Low": 1.3553176915423806,
+    "CI_MAE_High": 2.160797780260998,
+    "CI_R2_Low": 0.10210862768187053,
+    "CI_R2_High": 0.7091208513383959,
+    "RMSE_Fold_Std": 0.7498261093594535,
+    "R2_Fold_Std": 0.4293333598119349,
+    "R2_Fold_Min": -0.26990229146608735,
+    "R2_Fold_Max": 0.883101180942518
+  },
+  "n_calibration_samples": 50,
+  "dose_range_Gy": [
+    0.0,
+    10.0
+  ],
+  "alert_threshold_Gy": 8.0,
+  "n_alerts": 15,
+  "patients": {
+    "2": {
+      "n_fractions": 40,
+      "total_dose_Gy": 140.27224336582947,
+      "cumulative_final_Gy": 74.03472666446345,
+      "max_fractional_Gy": 8.78720584049881,
+      "n_alerts": 2
+    },
+    "5": {
+      "n_fractions": 40,
+      "total_dose_Gy": 165.51252395945454,
+      "cumulative_final_Gy": 86.7636112460615,
+      "max_fractional_Gy": 10.186799312048272,
+      "n_alerts": 4
+    },
+    "6": {
+      "n_fractions": 40,
+      "total_dose_Gy": 144.3716958809237,
+      "cumulative_final_Gy": 82.07764081130728,
+      "max_fractional_Gy": 10.82233671220568,
+      "n_alerts": 3
+    },
+    "7": {
+      "n_fractions": 40,
+      "total_dose_Gy": 189.62641385596913,
+      "cumulative_final_Gy": 99.34606457963444,
+      "max_fractional_Gy": 10.884639454769358,
+      "n_alerts": 6
+    }
+  },
+  "bilateral_asymmetry": [
+    {
+      "Patient": 2,
+      "N_Fractions_Matched": 20,
+      "Mean_Dose_Left_Gy": 3.311875835068301,
+      "Mean_Dose_Right_Gy": 3.7017363332231725,
+      "Total_Left_Gy": 66.23751670136602,
+      "Total_Right_Gy": 74.03472666446345,
+      "Bilateral_Asymmetry_pct": 11.117252816385543,
+      "Mean_PerFraction_Asymmetry_pct": 57.99567451386923,
+      "Higher_Dose_Side": "Right"
+    },
+    {
+      "Patient": 5,
+      "N_Fractions_Matched": 20,
+      "Mean_Dose_Left_Gy": 4.338180562303075,
+      "Mean_Dose_Right_Gy": 3.937445635669653,
+      "Total_Left_Gy": 86.76361124606152,
+      "Total_Right_Gy": 78.74891271339305,
+      "Bilateral_Asymmetry_pct": 9.684703418131445,
+      "Mean_PerFraction_Asymmetry_pct": 71.35261181746164,
+      "Higher_Dose_Side": "Left"
+    },
+    {
+      "Patient": 6,
+      "N_Fractions_Matched": 20,
+      "Mean_Dose_Left_Gy": 3.1147027534808207,
+      "Mean_Dose_Right_Gy": 4.103882040565364,
+      "Total_Left_Gy": 62.29405506961642,
+      "Total_Right_Gy": 82.07764081130728,
+      "Bilateral_Asymmetry_pct": 27.406460277377576,
+      "Mean_PerFraction_Asymmetry_pct": 86.41148609024516,
+      "Higher_Dose_Side": "Right"
+    },
+    {
+      "Patient": 7,
+      "N_Fractions_Matched": 20,
+      "Mean_Dose_Left_Gy": 4.967303228981722,
+      "Mean_Dose_Right_Gy": 4.514017463816736,
+      "Total_Left_Gy": 99.34606457963443,
+      "Total_Right_Gy": 90.28034927633472,
+      "Bilateral_Asymmetry_pct": 9.561658757292728,
+      "Mean_PerFraction_Asymmetry_pct": 69.10917186991821,
+      "Higher_Dose_Side": "Left"
+    }
+  ],
+  "shrinkage_correlation": [
+    {
+      "Patient": 2,
+      "N": 38,
+      "Pearson_r": 0.07678979718128885,
+      "Pearson_p": 0.6467879560865395,
+      "Spearman_rho": -0.09141630928381836,
+      "Spearman_p": 0.5851701479618442
+    },
+    {
+      "Patient": 5,
+      "N": 40,
+      "Pearson_r": -0.5353104199795824,
+      "Pearson_p": 0.00037199557733165635,
+      "Spearman_rho": -0.4668425461004057,
+      "Spearman_p": 0.002391475407263665
+    },
+    {
+      "Patient": 6,
+      "N": 40,
+      "Pearson_r": 0.7447665332264094,
+      "Pearson_p": 3.578144790696475e-08,
+      "Spearman_rho": 0.8262673747773414,
+      "Spearman_p": 5.183530340058706e-11
+    },
+    {
+      "Patient": 7,
+      "N": 40,
+      "Pearson_r": 0.7254899109431217,
+      "Pearson_p": 1.1836020184156434e-07,
+      "Spearman_rho": 0.7204496722865055,
+      "Spearman_p": 1.5920788989248397e-07
+    },
+    {
+      "Patient": "Pooled",
+      "N": 158,
+      "Pearson_r": 0.038700970663685344,
+      "Pearson_p": 0.6292506007000294,
+      "Spearman_rho": -0.00808142753929491,
+      "Spearman_p": 0.9197274720420989
+    }
+  ],
+  "regime_audit": [
+    {
+      "Regime": "0-4 Gy plateau",
+      "N": 30,
+      "RMSE_Gy": 2.1399260528502966,
+      "MAE_Gy": 1.611844896170258
+    },
+    {
+      "Regime": "4-6 Gy annealing drop",
+      "N": 7,
+      "RMSE_Gy": 2.656491768180897,
+      "MAE_Gy": 1.9164446470447332
+    },
+    {
+      "Regime": ">6 Gy defect generation",
+      "N": 13,
+      "RMSE_Gy": 2.2932478357480086,
+      "MAE_Gy": 1.9405504273910887
+    }
+  ],
+  "regime_audit_loo": [
+    {
+      "Regime": "0-4 Gy plateau",
+      "N": 30,
+      "RMSE_Gy": 1.757673399344198,
+      "MAE_Gy": 1.4216964871104207
+    },
+    {
+      "Regime": "4-6 Gy annealing drop",
+      "N": 7,
+      "RMSE_Gy": 2.5283782920529356,
+      "MAE_Gy": 1.7237200151743062
+    },
+    {
+      "Regime": ">6 Gy defect generation",
+      "N": 13,
+      "RMSE_Gy": 2.8996758820537964,
+      "MAE_Gy": 2.419103904887635
+    }
+  ],
+  "loo_metrics": {
+    "RMSE_Gy": 2.221427080727501,
+    "MAE_Gy": 1.7233057096614406,
+    "R2": 0.5010375859464604
+  },
+  "bootstrap_ci": {
+    "n_resamples": 2000,
+    "RMSE_Gy": [
+      1.7621419139928225,
+      2.747434894044631
+    ],
+    "MAE_Gy": [
+      1.3553176915423806,
+      2.160797780260998
+    ],
+    "R2": [
+      0.10210862768187053,
+      0.7091208513383959
+    ]
+  },
+  "diagnostics": [
+    {
+      "Protocol": "5-fold CV",
+      "Bias_Gy": 0.20528905620297805,
+      "SD_Diff_Gy": 2.2724471139136804,
+      "LoA_Low_Gy": -4.248707287067836,
+      "LoA_High_Gy": 4.6592853994737915,
+      "Proportional_Bias_Slope": -0.12699121121519802
+    },
+    {
+      "Protocol": "Leave-one-out",
+      "Bias_Gy": -0.10696685666510351,
+      "SD_Diff_Gy": 2.2413772111398464,
+      "LoA_Low_Gy": -4.5000661904992025,
+      "LoA_High_Gy": 4.286132477168996,
+      "Proportional_Bias_Slope": -0.16407029456863462
+    }
+  ]
+}
